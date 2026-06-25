@@ -1,0 +1,156 @@
+# ============================================================
+# prueba_fase2_fdisk_unmount_remove_edit_rename.smia
+# Objetivo:
+# Probar los comandos nuevos de Fase 2:
+#   - FDISK -add
+#   - FDISK -delete
+#   - UNMOUNT
+#   - REMOVE
+#   - EDIT
+#   - RENAME
+#
+# IMPORTANTE:
+# 1. Ejecuta este script en una corrida nueva de go run .
+#    Asi el primer mount genera el ID 551A.
+#
+# 2. Antes de ejecutar este script, crea el archivo externo para EDIT:
+#    mkdir -p /home/andhre/documents
+#    echo "Contenido editado desde archivo externo para Fase 2." > /home/andhre/documents/edit_p2.txt
+#
+# 3. Si el disco ya existe, el mkdisk puede dar error.
+#    Puedes borrar antes:
+#    rm -f ./discos/p2_comandos.dsk
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. Crear disco de prueba
+# ------------------------------------------------------------
+mkdisk -size=20 -unit=M -fit=FF -path="./discos/p2_comandos.dsk"
+
+# ------------------------------------------------------------
+# 2. Crear particion principal
+# ------------------------------------------------------------
+fdisk -size=4 -unit=M -type=P -fit=WF -path="./discos/p2_comandos.dsk" -name=Part1
+
+# ------------------------------------------------------------
+# 3. Probar FDISK ADD positivo
+# Debe aumentar Part1 de 4M a 5M, si hay espacio libre despues.
+# ------------------------------------------------------------
+fdisk -add=1 -unit=M -path="./discos/p2_comandos.dsk" -name=Part1
+
+# ------------------------------------------------------------
+# 4. Probar FDISK ADD negativo
+# Debe reducir Part1 en 512K.
+# ------------------------------------------------------------
+fdisk -add=-512 -unit=K -path="./discos/p2_comandos.dsk" -name=Part1
+
+# ------------------------------------------------------------
+# 5. Crear particion temporal para probar DELETE
+# ------------------------------------------------------------
+fdisk -size=1 -unit=M -type=P -fit=FF -path="./discos/p2_comandos.dsk" -name=PartDelete
+
+# ------------------------------------------------------------
+# 6. Probar FDISK DELETE FAST
+# Cuando pregunte confirmacion, escribe: s
+# ------------------------------------------------------------
+fdisk -delete=fast -path="./discos/p2_comandos.dsk" -name=PartDelete
+
+# ------------------------------------------------------------
+# 7. Crear otra particion temporal para probar DELETE FULL
+# ------------------------------------------------------------
+fdisk -size=1 -unit=M -type=P -fit=FF -path="./discos/p2_comandos.dsk" -name=PartFull
+
+# ------------------------------------------------------------
+# 8. Probar FDISK DELETE FULL
+# Cuando pregunte confirmacion, escribe: s
+# ------------------------------------------------------------
+fdisk -delete=full -path="./discos/p2_comandos.dsk" -name=PartFull
+
+# ------------------------------------------------------------
+# 9. Montar Part1
+# Si ejecutas este script en una corrida nueva, el ID debe ser 551A.
+# ------------------------------------------------------------
+mount -path="./discos/p2_comandos.dsk" -name=Part1
+
+# ------------------------------------------------------------
+# 10. Formatear EXT2
+# ------------------------------------------------------------
+mkfs -type=full -id=551A
+
+# ------------------------------------------------------------
+# 11. Login root
+# ------------------------------------------------------------
+login -user=root -pass=123 -id=551A
+
+# ------------------------------------------------------------
+# 12. Crear estructura base para probar REMOVE, EDIT y RENAME
+# ------------------------------------------------------------
+mkdir -p -path=/home/user/docs
+mkfile -path=/home/user/docs/a.txt -size=25
+
+# Validar contenido inicial
+cat -file=/home/user/docs/a.txt
+
+# ------------------------------------------------------------
+# 13. Probar EDIT
+# Reemplaza el contenido de /home/user/docs/a.txt
+# usando un archivo real de Linux.
+# ------------------------------------------------------------
+edit -path=/home/user/docs/a.txt -contenido=/home/andhre/documents/edit_p2.txt
+
+# Validar contenido editado
+cat -file=/home/user/docs/a.txt
+
+# ------------------------------------------------------------
+# 14. Probar RENAME
+# Cambia a.txt por b.txt
+# ------------------------------------------------------------
+rename -path=/home/user/docs/a.txt -name=b.txt
+
+# Validar que el nuevo nombre existe
+cat -file=/home/user/docs/b.txt
+
+# Este debe dar error porque a.txt ya no existe
+cat -file=/home/user/docs/a.txt
+
+# ------------------------------------------------------------
+# 15. Probar REMOVE sobre archivo
+# ------------------------------------------------------------
+remove -path=/home/user/docs/b.txt
+
+# Este debe dar error porque b.txt fue eliminado
+cat -file=/home/user/docs/b.txt
+
+# ------------------------------------------------------------
+# 16. Probar REMOVE sobre carpeta recursiva
+# ------------------------------------------------------------
+mkdir -p -path=/home/user/docs/sub1/sub2
+mkfile -path=/home/user/docs/sub1/sub2/c.txt -size=40
+cat -file=/home/user/docs/sub1/sub2/c.txt
+
+remove -path=/home/user/docs/sub1
+
+# Este debe dar error porque la carpeta sub1 fue eliminada
+cat -file=/home/user/docs/sub1/sub2/c.txt
+
+# ------------------------------------------------------------
+# 17. Generar reportes para validar visualmente
+# ------------------------------------------------------------
+rep -id=551A -path="./reportes/p2_tree_final.png" -name=tree
+rep -id=551A -path="./reportes/p2_inode_final.png" -name=inode
+rep -id=551A -path="./reportes/p2_block_final.png" -name=block
+rep -id=551A -path="./reportes/p2_bm_inode_final.txt" -name=bm_inode
+rep -id=551A -path="./reportes/p2_bm_block_final.txt" -name=bm_block
+
+# ------------------------------------------------------------
+# 18. Logout y UNMOUNT
+# ------------------------------------------------------------
+logout
+unmount -id=551A
+
+# Este segundo unmount debe dar error porque ya se desmontó
+unmount -id=551A
+
+# ============================================================
+# Fin de prueba
+# ============================================================

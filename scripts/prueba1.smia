@@ -1,0 +1,8 @@
+# Crear disco
+mkdisk -size=10 -unit=M -path="./discos/pause_test.mia"
+
+# Pausa para verificar que el disco se creó
+pause
+
+# Continuar después de presionar ENTER
+fdisk -size=2 -unit=M -path="./discos/pause_test.mia" -name=Part1

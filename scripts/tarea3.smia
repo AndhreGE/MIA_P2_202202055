@@ -1,0 +1,62 @@
+# ============================================================
+# reporte_arbol_desde_mkfs.smia
+# Objetivo:
+# Generar el reporte TREE inmediatamente despues de ejecutar MKFS.
+#
+# Ejecutar:
+#   execute -path="./scripts/reporte_arbol_desde_mkfs.smia"
+#
+# Nota:
+# Este script asume que el primer mount genera el ID 551A.
+# Si el ID generado es diferente, cambia 551A por el ID mostrado.
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. Crear disco de prueba
+# ------------------------------------------------------------
+mkdisk -size=10 -unit=M -fit=FF -path="./discos/arbol_mkfs.dsk"
+
+# ------------------------------------------------------------
+# 2. Crear particion primaria
+# ------------------------------------------------------------
+fdisk -size=3 -unit=M -type=P -fit=WF -path="./discos/arbol_mkfs.dsk" -name=Primaria1
+
+# ------------------------------------------------------------
+# 3. Montar particion primaria
+# ------------------------------------------------------------
+mount -path="./discos/arbol_mkfs.dsk" -name=Primaria1
+
+# ------------------------------------------------------------
+# 4. Formatear la particion como EXT2
+# En este punto se crea:
+#   /
+#   /users.txt
+# ------------------------------------------------------------
+mkfs -type=full -id=551A
+
+# ------------------------------------------------------------
+# 5. Generar reporte TREE inmediatamente despues de MKFS
+# Este reporte debe mostrar el arbol inicial del sistema:
+#   Inodo raiz /
+#   Bloque carpeta raiz
+#   Inodo users.txt
+#   Bloque archivo users.txt
+# ------------------------------------------------------------
+rep -id=551A -path="./reportes/arbol_desde_mkfs.png" -name=tree
+
+# ------------------------------------------------------------
+# 6. Reportes opcionales para validar el resultado inicial
+# ------------------------------------------------------------
+rep -id=551A -path="./reportes/sb_desde_mkfs.png" -name=sb
+rep -id=551A -path="./reportes/inode_desde_mkfs.png" -name=inode
+rep -id=551A -path="./reportes/block_desde_mkfs.png" -name=block
+rep -id=551A -path="./reportes/file_users_desde_mkfs.txt" -path_file_ls="/users.txt" -name=file
+
+# ------------------------------------------------------------
+# 7. Pausa para revisar reportes
+# ------------------------------------------------------------
+pause
+
+# ============================================================
+# Fin del script
+# ============================================================

@@ -1,0 +1,5 @@
+mkdisk -unit=M -size=100 -path=/home/andhre/mia/cali/prueba.dsk
+fdisk -type=P -unit=M -name=Part1 -size=10 -path=/home/andhre/mia/cali/prueba.dsk
+mount -path=/home/andhre/mia/cali/prueba.dsk -name=Part1
+rep -id=551A -Path=/home/andhre/reportes/particiones/prueba1.jpg -name=disk
+rep -id=551A -Path=/home/andhre/reportes/particiones/prueba.jpg -name=mbr
