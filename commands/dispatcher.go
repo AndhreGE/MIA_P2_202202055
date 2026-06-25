@@ -76,6 +76,9 @@ func Execute(input string, reader *bufio.Reader) {
 	case "rename":
 		err = RENAME(cmd)
 
+	case "copy":
+		err = COPY(cmd)
+
 	case "rep":
 		err = REP(cmd)
 
