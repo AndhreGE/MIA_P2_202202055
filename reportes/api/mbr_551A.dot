@@ -1,0 +1,57 @@
+digraph MBRReport {
+  graph [rankdir=TB, bgcolor="white"];
+  node [shape=plaintext];
+  edge [style=invis];
+
+  mbr [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>REPORTE MBR</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Disco</B></TD><TD>/home/andhre/Escritorio/MIA_P2_202202055/discos/report_api_test.dsk</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>mbr_tamano</B></TD><TD>41943040 bytes</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>mbr_fecha_creacion</B></TD><TD>2026-06-26 23:29:16</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>mbr_dsk_signature</B></TD><TD>569069140</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>dsk_fit</B></TD><TD>F - First Fit</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>sizeof(MBR)</B></TD><TD>169 bytes</TD></TR>
+    </TABLE>
+  >];
+
+  part0 [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>PARTICIÓN 1</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_status</B></TD><TD>0</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_type</B></TD><TD>P - Primaria</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_fit</B></TD><TD>W - Worst Fit</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_start</B></TD><TD>169</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_s</B></TD><TD>8388608 bytes</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_name</B></TD><TD>Part1</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_correlative</B></TD><TD>1</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_id</B></TD><TD></TD></TR>
+    </TABLE>
+  >];
+
+  mbr -> part0;
+  part1 [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>PARTICIÓN 2</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Estado</B></TD><TD>Vacía</TD></TR>
+    </TABLE>
+  >];
+
+  part0 -> part1;
+  part2 [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>PARTICIÓN 3</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Estado</B></TD><TD>Vacía</TD></TR>
+    </TABLE>
+  >];
+
+  part1 -> part2;
+  part3 [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>PARTICIÓN 4</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Estado</B></TD><TD>Vacía</TD></TR>
+    </TABLE>
+  >];
+
+  part2 -> part3;
+}

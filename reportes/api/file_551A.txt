@@ -1,0 +1,12 @@
+REPORTE FILE
+============
+
+Nombre: users.txt
+Ruta: /users.txt
+Inodo: 1
+Tamaño: 27 bytes
+
+Contenido:
+----------
+1,G,root
+1,U,root,root,123

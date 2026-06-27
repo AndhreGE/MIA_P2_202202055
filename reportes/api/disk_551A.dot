@@ -1,0 +1,17 @@
+digraph DISKReport {
+  graph [rankdir=LR, bgcolor="white"];
+  node [shape=plaintext];
+
+  disk [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="8">
+      <TR><TD COLSPAN="3" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>REPORTE DISK</B></FONT></TD></TR>
+      <TR><TD COLSPAN="3"><B>Disco:</B> /home/andhre/Escritorio/MIA_P2_202202055/discos/report_api_test.dsk</TD></TR>
+      <TR><TD COLSPAN="3"><B>Tamaño total:</B> 41943040 bytes</TD></TR>
+      <TR>
+        <TD BGCOLOR="#1F4E79"><FONT COLOR="white"><B>MBR</B><BR/>169 bytes<BR/>0.00%</FONT></TD>
+        <TD BGCOLOR="#D9EAF7"><FONT COLOR="black"><B>Primaria</B><BR/>Part1<BR/>8388608 bytes<br/>20.00%</FONT></TD>
+        <TD BGCOLOR="#F2F2F2"><FONT COLOR="black"><B>Libre</B><BR/>33554263 bytes<BR/>80.00%</FONT></TD>
+      </TR>
+    </TABLE>
+  >];
+}
