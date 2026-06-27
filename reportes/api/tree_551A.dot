@@ -6,7 +6,7 @@ digraph TREEReport {
   title [label=<
     <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="8">
       <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>REPORTE TREE - SISTEMA EXT2</B></FONT></TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>Disco</B></TD><TD>/home/andhre/Escritorio/MIA_P2_202202055/discos/report_api_test.dsk</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Disco</B></TD><TD>/home/andhre/Escritorio/MIA_P2_202202055/discos/frontend_test.dsk</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>Inicio partición</B></TD><TD>169</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>Raíz</B></TD><TD>Inodo 0</TD></TR>
     </TABLE>
@@ -20,9 +20,9 @@ digraph TREEReport {
       <TR><TD BGCOLOR="#D9EAF7"><B>i_uid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_gid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_s</B></TD><TD>0 bytes</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-26 23:34:56</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-26 23:31:28</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-26 23:34:56</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-27 02:06:23</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-27 02:05:16</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-27 02:06:23</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_type</B></TD><TD>0 - Carpeta</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_perm</B></TD><TD>777</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_block</B></TD><TD>0:0 | 1:-1 | 2:-1 | 3:-1 | 4:-1 | 5:-1 | 6:-1 | 7:-1 | 8:-1 | 9:-1 | 10:-1 | 11:-1 | 12:-1 | 13:-1 | 14:-1</TD></TR>
@@ -53,9 +53,9 @@ digraph TREEReport {
       <TR><TD BGCOLOR="#D9EAF7"><B>i_uid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_gid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_s</B></TD><TD>27 bytes</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-26 23:31:28</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-26 23:31:28</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-26 23:31:28</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-27 02:05:16</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-27 02:05:16</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-27 02:05:16</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_type</B></TD><TD>1 - Archivo</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_perm</B></TD><TD>664</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_block</B></TD><TD>0:1 | 1:-1 | 2:-1 | 3:-1 | 4:-1 | 5:-1 | 6:-1 | 7:-1 | 8:-1 | 9:-1 | 10:-1 | 11:-1 | 12:-1 | 13:-1 | 14:-1</TD></TR>
@@ -79,9 +79,9 @@ digraph TREEReport {
       <TR><TD BGCOLOR="#D9EAF7"><B>i_uid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_gid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_s</B></TD><TD>0 bytes</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-26 23:34:56</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-26 23:34:56</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-26 23:34:56</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-27 02:06:23</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-27 02:06:23</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-27 02:06:23</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_type</B></TD><TD>0 - Carpeta</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_perm</B></TD><TD>664</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_block</B></TD><TD>0:2 | 1:-1 | 2:-1 | 3:-1 | 4:-1 | 5:-1 | 6:-1 | 7:-1 | 8:-1 | 9:-1 | 10:-1 | 11:-1 | 12:-1 | 13:-1 | 14:-1</TD></TR>
@@ -112,9 +112,9 @@ digraph TREEReport {
       <TR><TD BGCOLOR="#D9EAF7"><B>i_uid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_gid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_s</B></TD><TD>0 bytes</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-26 23:35:04</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-26 23:34:56</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-26 23:35:04</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-27 02:06:23</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-27 02:06:23</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-27 02:06:23</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_type</B></TD><TD>0 - Carpeta</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_perm</B></TD><TD>664</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_block</B></TD><TD>0:3 | 1:-1 | 2:-1 | 3:-1 | 4:-1 | 5:-1 | 6:-1 | 7:-1 | 8:-1 | 9:-1 | 10:-1 | 11:-1 | 12:-1 | 13:-1 | 14:-1</TD></TR>
@@ -132,8 +132,8 @@ digraph TREEReport {
       <TR><TD BGCOLOR="#D9EAF7"><B>b_content[1].b_inodo</B></TD><TD>2</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>b_content[2].b_name</B></TD><TD>docs</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>b_content[2].b_inodo</B></TD><TD>4</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[3].b_name</B></TD><TD>images</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[3].b_inodo</B></TD><TD>5</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[3].b_name</B></TD><TD></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[3].b_inodo</B></TD><TD>-1</TD></TR>
     </TABLE>
   >];
 
@@ -145,9 +145,9 @@ digraph TREEReport {
       <TR><TD BGCOLOR="#D9EAF7"><B>i_uid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_gid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_s</B></TD><TD>0 bytes</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-27 00:15:45</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-26 23:34:56</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-27 00:15:45</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-27 02:06:42</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-27 02:06:23</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-27 02:06:42</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_type</B></TD><TD>0 - Carpeta</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_perm</B></TD><TD>664</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_block</B></TD><TD>0:4 | 1:-1 | 2:-1 | 3:-1 | 4:-1 | 5:-1 | 6:-1 | 7:-1 | 8:-1 | 9:-1 | 10:-1 | 11:-1 | 12:-1 | 13:-1 | 14:-1</TD></TR>
@@ -164,76 +164,24 @@ digraph TREEReport {
       <TR><TD BGCOLOR="#D9EAF7"><B>b_content[1].b_name</B></TD><TD>..</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>b_content[1].b_inodo</B></TD><TD>3</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>b_content[2].b_name</B></TD><TD>a.txt</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[2].b_inodo</B></TD><TD>6</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[3].b_name</B></TD><TD>b.txt</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[3].b_inodo</B></TD><TD>7</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[2].b_inodo</B></TD><TD>5</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[3].b_name</B></TD><TD></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[3].b_inodo</B></TD><TD>-1</TD></TR>
     </TABLE>
   >];
 
-  tree_block_4 -> tree_inode_6 [label="a.txt"];
-  tree_inode_6 [label=<
-    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
-      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>INODO 6</B></FONT></TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>Posición byte</B></TD><TD>102149</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_uid</B></TD><TD>1</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_gid</B></TD><TD>1</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_s</B></TD><TD>30 bytes</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-27 00:15:37</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-27 00:15:37</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-27 00:15:37</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_type</B></TD><TD>1 - Archivo</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_perm</B></TD><TD>664</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_block</B></TD><TD>0:6 | 1:-1 | 2:-1 | 3:-1 | 4:-1 | 5:-1 | 6:-1 | 7:-1 | 8:-1 | 9:-1 | 10:-1 | 11:-1 | 12:-1 | 13:-1 | 14:-1</TD></TR>
-    </TABLE>
-  >];
-
-  tree_inode_6 -> tree_block_6 [label="i_block[0]"];
-  tree_block_6 [label=<
-    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
-      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>BLOQUE ARCHIVO 6</B></FONT></TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>Posición byte</B></TD><TD>3537893</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content</B></TD><TD>012345678901234567890123456789</TD></TR>
-    </TABLE>
-  >];
-
-  tree_block_4 -> tree_inode_7 [label="b.txt"];
-  tree_inode_7 [label=<
-    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
-      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>INODO 7</B></FONT></TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>Posición byte</B></TD><TD>102285</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_uid</B></TD><TD>1</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_gid</B></TD><TD>1</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_s</B></TD><TD>50 bytes</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-27 00:15:45</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-27 00:15:45</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-27 00:15:45</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_type</B></TD><TD>1 - Archivo</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_perm</B></TD><TD>664</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_block</B></TD><TD>0:7 | 1:-1 | 2:-1 | 3:-1 | 4:-1 | 5:-1 | 6:-1 | 7:-1 | 8:-1 | 9:-1 | 10:-1 | 11:-1 | 12:-1 | 13:-1 | 14:-1</TD></TR>
-    </TABLE>
-  >];
-
-  tree_inode_7 -> tree_block_7 [label="i_block[0]"];
-  tree_block_7 [label=<
-    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
-      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>BLOQUE ARCHIVO 7</B></FONT></TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>Posición byte</B></TD><TD>3537957</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content</B></TD><TD>01234567890123456789012345678901234567890123456789</TD></TR>
-    </TABLE>
-  >];
-
-  tree_block_3 -> tree_inode_5 [label="images"];
+  tree_block_4 -> tree_inode_5 [label="a.txt"];
   tree_inode_5 [label=<
     <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
       <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>INODO 5</B></FONT></TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>Posición byte</B></TD><TD>102013</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_uid</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_gid</B></TD><TD>1</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_s</B></TD><TD>0 bytes</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-26 23:35:04</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-26 23:35:04</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-26 23:35:04</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>i_type</B></TD><TD>0 - Carpeta</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_s</B></TD><TD>30 bytes</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_atime</B></TD><TD>2026-06-27 02:06:42</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_ctime</B></TD><TD>2026-06-27 02:06:42</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_mtime</B></TD><TD>2026-06-27 02:06:42</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>i_type</B></TD><TD>1 - Archivo</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_perm</B></TD><TD>664</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>i_block</B></TD><TD>0:5 | 1:-1 | 2:-1 | 3:-1 | 4:-1 | 5:-1 | 6:-1 | 7:-1 | 8:-1 | 9:-1 | 10:-1 | 11:-1 | 12:-1 | 13:-1 | 14:-1</TD></TR>
     </TABLE>
@@ -242,16 +190,9 @@ digraph TREEReport {
   tree_inode_5 -> tree_block_5 [label="i_block[0]"];
   tree_block_5 [label=<
     <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
-      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>BLOQUE CARPETA 5</B></FONT></TD></TR>
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>BLOQUE ARCHIVO 5</B></FONT></TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>Posición byte</B></TD><TD>3537829</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[0].b_name</B></TD><TD>.</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[0].b_inodo</B></TD><TD>5</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[1].b_name</B></TD><TD>..</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[1].b_inodo</B></TD><TD>3</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[2].b_name</B></TD><TD></TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[2].b_inodo</B></TD><TD>-1</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[3].b_name</B></TD><TD></TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>b_content[3].b_inodo</B></TD><TD>-1</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>b_content</B></TD><TD>012345678901234567890123456789</TD></TR>
     </TABLE>
   >];
 

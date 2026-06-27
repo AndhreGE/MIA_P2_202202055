@@ -6,10 +6,10 @@ digraph MBRReport {
   mbr [label=<
     <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
       <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>REPORTE MBR</B></FONT></TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>Disco</B></TD><TD>/home/andhre/Escritorio/MIA_P2_202202055/discos/report_api_test.dsk</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Disco</B></TD><TD>/home/andhre/Escritorio/MIA_P2_202202055/discos/frontend_test.dsk</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>mbr_tamano</B></TD><TD>41943040 bytes</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>mbr_fecha_creacion</B></TD><TD>2026-06-26 23:29:16</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>mbr_dsk_signature</B></TD><TD>569069140</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>mbr_fecha_creacion</B></TD><TD>2026-06-27 02:03:54</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>mbr_dsk_signature</B></TD><TD>1763238938</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>dsk_fit</B></TD><TD>F - First Fit</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>sizeof(MBR)</B></TD><TD>169 bytes</TD></TR>
     </TABLE>

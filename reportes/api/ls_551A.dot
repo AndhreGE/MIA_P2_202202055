@@ -5,8 +5,8 @@ digraph LSReport {
   ls [label=<
     <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
       <TR><TD COLSPAN="10" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>REPORTE LS</B></FONT></TD></TR>
-      <TR><TD COLSPAN="10"><B>Disco:</B> /home/andhre/Escritorio/MIA_P2_202202055/discos/report_api_test.dsk</TD></TR>
-      <TR><TD COLSPAN="10"><B>Ruta:</B> /</TD></TR>
+      <TR><TD COLSPAN="10"><B>Disco:</B> /home/andhre/Escritorio/MIA_P2_202202055/discos/frontend_test.dsk</TD></TR>
+      <TR><TD COLSPAN="10"><B>Ruta:</B> /users.txt</TD></TR>
       <TR>
         <TD BGCOLOR="#D9EAF7"><B>Permisos</B></TD>
         <TD BGCOLOR="#D9EAF7"><B>Owner</B></TD>
@@ -20,100 +20,16 @@ digraph LSReport {
         <TD BGCOLOR="#D9EAF7"><B>Ruta</B></TD>
       </TR>
       <TR>
-        <TD>777</TD>
-        <TD>root</TD>
-        <TD>root</TD>
-        <TD>0</TD>
-        <TD>2026-06-26 23:31:28</TD>
-        <TD>2026-06-26</TD>
-        <TD>23:34:56</TD>
-        <TD>Carpeta</TD>
-        <TD>0</TD>
-        <TD>/</TD>
-      </TR>
-      <TR>
         <TD>664</TD>
         <TD>root</TD>
         <TD>root</TD>
         <TD>27</TD>
-        <TD>2026-06-26 23:31:28</TD>
-        <TD>2026-06-26</TD>
-        <TD>23:31:28</TD>
+        <TD>2026-06-27 02:05:16</TD>
+        <TD>2026-06-27</TD>
+        <TD>02:05:16</TD>
         <TD>Archivo</TD>
         <TD>1</TD>
         <TD>/users.txt</TD>
-      </TR>
-      <TR>
-        <TD>664</TD>
-        <TD>root</TD>
-        <TD>root</TD>
-        <TD>0</TD>
-        <TD>2026-06-26 23:34:56</TD>
-        <TD>2026-06-26</TD>
-        <TD>23:34:56</TD>
-        <TD>Carpeta</TD>
-        <TD>2</TD>
-        <TD>/home</TD>
-      </TR>
-      <TR>
-        <TD>664</TD>
-        <TD>root</TD>
-        <TD>root</TD>
-        <TD>0</TD>
-        <TD>2026-06-26 23:34:56</TD>
-        <TD>2026-06-26</TD>
-        <TD>23:35:04</TD>
-        <TD>Carpeta</TD>
-        <TD>3</TD>
-        <TD>/home/user</TD>
-      </TR>
-      <TR>
-        <TD>664</TD>
-        <TD>root</TD>
-        <TD>root</TD>
-        <TD>0</TD>
-        <TD>2026-06-26 23:34:56</TD>
-        <TD>2026-06-27</TD>
-        <TD>00:15:45</TD>
-        <TD>Carpeta</TD>
-        <TD>4</TD>
-        <TD>/home/user/docs</TD>
-      </TR>
-      <TR>
-        <TD>664</TD>
-        <TD>root</TD>
-        <TD>root</TD>
-        <TD>30</TD>
-        <TD>2026-06-27 00:15:37</TD>
-        <TD>2026-06-27</TD>
-        <TD>00:15:37</TD>
-        <TD>Archivo</TD>
-        <TD>6</TD>
-        <TD>/home/user/docs/a.txt</TD>
-      </TR>
-      <TR>
-        <TD>664</TD>
-        <TD>root</TD>
-        <TD>root</TD>
-        <TD>50</TD>
-        <TD>2026-06-27 00:15:45</TD>
-        <TD>2026-06-27</TD>
-        <TD>00:15:45</TD>
-        <TD>Archivo</TD>
-        <TD>7</TD>
-        <TD>/home/user/docs/b.txt</TD>
-      </TR>
-      <TR>
-        <TD>664</TD>
-        <TD>root</TD>
-        <TD>root</TD>
-        <TD>0</TD>
-        <TD>2026-06-26 23:35:04</TD>
-        <TD>2026-06-26</TD>
-        <TD>23:35:04</TD>
-        <TD>Carpeta</TD>
-        <TD>5</TD>
-        <TD>/home/user/images</TD>
       </TR>
     </TABLE>
   >];

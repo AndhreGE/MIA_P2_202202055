@@ -5,21 +5,21 @@ digraph SBReport {
   sb [label=<
     <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
       <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>REPORTE SUPERBLOQUE</B></FONT></TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>Disco</B></TD><TD>/home/andhre/Escritorio/MIA_P2_202202055/discos/report_api_test.dsk</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Disco</B></TD><TD>/home/andhre/Escritorio/MIA_P2_202202055/discos/frontend_test.dsk</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>Inicio partición</B></TD><TD>169</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_filesystem_type</B></TD><TD>2</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_inodes_count</B></TD><TD>25266</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_blocks_count</B></TD><TD>75798</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>s_free_blocks_count</B></TD><TD>75790</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>s_free_inodes_count</B></TD><TD>25258</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>s_mtime</B></TD><TD>2026-06-26 23:31:28</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>s_free_blocks_count</B></TD><TD>75792</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>s_free_inodes_count</B></TD><TD>25260</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>s_mtime</B></TD><TD>2026-06-27 02:05:16</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_umtime</B></TD><TD></TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_mnt_count</B></TD><TD>1</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_magic</B></TD><TD>0xEF53</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_inode_s</B></TD><TD>136 bytes</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_block_s</B></TD><TD>64 bytes</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>s_first_ino</B></TD><TD>8</TD></TR>
-      <TR><TD BGCOLOR="#D9EAF7"><B>s_first_blo</B></TD><TD>8</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>s_first_ino</B></TD><TD>6</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>s_first_blo</B></TD><TD>6</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_bm_inode_start</B></TD><TD>269</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_bm_block_start</B></TD><TD>25535</TD></TR>
       <TR><TD BGCOLOR="#D9EAF7"><B>s_inode_start</B></TD><TD>101333</TD></TR>
