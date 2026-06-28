@@ -29,12 +29,12 @@
 <polygon fill="none" stroke="black" points="9.5,-710.5 9.5,-739.5 179.5,-739.5 179.5,-710.5 9.5,-710.5"/>
 <text text-anchor="start" x="16.5" y="-722.3" font-family="Times,serif" font-weight="bold" font-size="14.00">mbr_fecha_creacion</text>
 <polygon fill="none" stroke="black" points="179.5,-710.5 179.5,-739.5 692.5,-739.5 692.5,-710.5 179.5,-710.5"/>
-<text text-anchor="start" x="361.5" y="-721.3" font-family="Times,serif" font-size="14.00">2026&#45;06&#45;27 02:03:54</text>
+<text text-anchor="start" x="361.5" y="-721.3" font-family="Times,serif" font-size="14.00">2026&#45;06&#45;27 18:19:16</text>
 <polygon fill="#d9eaf7" stroke="transparent" points="9.5,-681.5 9.5,-710.5 179.5,-710.5 179.5,-681.5 9.5,-681.5"/>
 <polygon fill="none" stroke="black" points="9.5,-681.5 9.5,-710.5 179.5,-710.5 179.5,-681.5 9.5,-681.5"/>
 <text text-anchor="start" x="19" y="-693.3" font-family="Times,serif" font-weight="bold" font-size="14.00">mbr_dsk_signature</text>
 <polygon fill="none" stroke="black" points="179.5,-681.5 179.5,-710.5 692.5,-710.5 692.5,-681.5 179.5,-681.5"/>
-<text text-anchor="start" x="390.5" y="-692.3" font-family="Times,serif" font-size="14.00">1763238938</text>
+<text text-anchor="start" x="390.5" y="-692.3" font-family="Times,serif" font-size="14.00">1110094604</text>
 <polygon fill="#d9eaf7" stroke="transparent" points="9.5,-652.5 9.5,-681.5 179.5,-681.5 179.5,-652.5 9.5,-652.5"/>
 <polygon fill="none" stroke="black" points="9.5,-652.5 9.5,-681.5 179.5,-681.5 179.5,-652.5 9.5,-652.5"/>
 <text text-anchor="start" x="68.5" y="-664.3" font-family="Times,serif" font-weight="bold" font-size="14.00">dsk_fit</text>

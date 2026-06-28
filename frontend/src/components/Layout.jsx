@@ -7,9 +7,14 @@ function Layout({
   mounts,
   selectedId,
   setSelectedId,
-  refreshGlobalData
+  refreshGlobalData,
+  disks,
+  selectedDisk,
+  setSelectedDisk
 }) {
   const pages = [
+    { key: 'disk', label: 'Discos' },
+    { key: 'partitions', label: 'Particiones' },
     { key: 'login', label: 'Login' },
     { key: 'console', label: 'Consola' },
     { key: 'explorer', label: 'Explorador' },
@@ -47,7 +52,23 @@ function Layout({
         </div>
 
         <div className="sidebar-card">
-          <h3>Partición</h3>
+          <h3>Disco seleccionado</h3>
+
+          <select
+            value={selectedDisk}
+            onChange={(event) => setSelectedDisk(event.target.value)}
+          >
+            <option value="">Seleccione un disco</option>
+            {disks.map((disk) => (
+              <option key={disk.path} value={disk.path}>
+                {disk.path}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div className="sidebar-card">
+          <h3>Partición montada</h3>
 
           <select
             value={selectedId}
